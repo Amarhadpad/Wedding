@@ -816,6 +816,35 @@
       gap: 12px;
     }
 
+    .haldi-section {
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    .haldi-section::before,
+    .haldi-section::after {
+      position: absolute;
+      z-index: -1;
+      color: rgba(212, 175, 55, 0.3);
+      font-size: 3.2rem;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .haldi-section::before {
+      content: "✿";
+      top: 16px;
+      right: 22px;
+      transform: rotate(12deg);
+    }
+
+    .haldi-section::after {
+      content: "✿";
+      bottom: 18px;
+      left: 22px;
+      transform: rotate(-12deg);
+    }
+
     .btn-royal, .btn-outline {
       display: inline-flex;
       align-items: center;
@@ -1386,6 +1415,42 @@
         </div>
       </section>
 
+      <!-- HALDI CEREMONY SECTION -->
+      <section class="haldi-section" id="haldi-ceremony">
+        <div class="section-kicker" data-i18n="haldiKicker">A joyful pre-wedding celebration</div>
+        <h2 class="section-title" data-i18n="haldiHeading">Haldi Ceremony</h2>
+        <div class="section-divider"><span>❖</span></div>
+
+        <div class="details-grid">
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">📅</div>
+            <div class="detail-heading" data-i18n="haldiDateLabel">Date</div>
+            <div class="detail-main" data-i18n="haldiDateMain">27 December</div>
+            <div class="detail-sub">2027</div>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">⏰</div>
+            <div class="detail-heading" data-i18n="haldiTimeLabel">Time</div>
+            <div class="detail-main" data-i18n="haldiTimeMain">6:00 PM onwards</div>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">📍</div>
+            <div class="detail-heading" data-i18n="haldiVenueLabel">Venue</div>
+            <div class="detail-main" data-i18n="haldiVenueMain">Mukramba Village, Karnataka</div>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <a class="btn-royal" target="_blank" rel="noopener noreferrer"
+             href="https://maps.app.goo.gl/5mgr5LSvuNcpFazZ7?g_st=ac"
+             data-i18n="haldiLocationButton">
+            📍 View Location on Google Maps
+          </a>
+        </div>
+      </section>
+
       <!-- MUHURTHAM & VENUE SECTION -->
       <section id="ceremony">
         <div class="section-kicker" data-i18n="ceremonyKicker">Shubha Muhurtham &amp; Venue</div>
@@ -1516,6 +1581,15 @@
           nameGroom: 'Rakesh',
           familyBride: 'D/o. Smt. Sunita &amp; Sri Sidram Hadpad,<br />Mukramba, Tal. Kalagi, Dist. Kalaburagi',
           familyGroom: 'S/o. Smt. Mahananda &amp; Sri Umesh Hadpad,<br />Hudgi, Tq. Humnabad, Dist. Bidar',
+          haldiKicker: 'A joyful pre-wedding celebration',
+          haldiHeading: 'Haldi Ceremony',
+          haldiDateLabel: 'Date',
+          haldiDateMain: '27 December',
+          haldiTimeLabel: 'Time',
+          haldiTimeMain: '6:00 PM onwards',
+          haldiVenueLabel: 'Venue',
+          haldiVenueMain: 'Mukramba Village, Karnataka',
+          haldiLocationButton: '📍 View Location on Google Maps',
           ceremonyKicker: 'Shubha Muhurtham & Venue',
           ceremonyHeading: 'Wedding Details',
           dateLabel: 'Wedding Date',
@@ -1595,6 +1669,15 @@
           nameGroom: 'ರಾಕೇಶ್',
           familyBride: 'ಶ್ರೀಮತಿ ಸುನೀತಾ ಮತ್ತು ಶ್ರೀ ಸಿದ್ರಾಮ್ ಹಡಪದ್ ಅವರ ಸುಪುತ್ರಿ,<br />ಮುಕ್ರಂಬಾ, ತಾ. ಕಾಳಗಿ, ಜಿ. ಕಲಬುರಗಿ',
           familyGroom: 'ಶ್ರೀಮತಿ ಮಹಾನಂದ ಮತ್ತು ಶ್ರೀ ಉಮೇಶ್ ಹಡಪದ್ ಅವರ ಸುಪುತ್ರ,<br />ಹುಡಗಿ, ತಾ. ಹುಮನಾಬಾದ್, ಜಿ. ಬೀದರ್',
+          haldiKicker: 'ಮದುವೆ ಪೂರ್ವದ ಸಂಭ್ರಮದ ಆಚರಣೆ',
+          haldiHeading: 'ಹಲ್ದಿ ಸಮಾರಂಭ',
+          haldiDateLabel: 'ದಿನಾಂಕ',
+          haldiDateMain: '27 ಡಿಸೆಂಬರ್',
+          haldiTimeLabel: 'ಸಮಯ',
+          haldiTimeMain: 'ಸಂಜೆ 6:00 ಗಂಟೆಯಿಂದ',
+          haldiVenueLabel: 'ಸ್ಥಳ',
+          haldiVenueMain: 'ಮುಕ್ರಂಬಾ ಗ್ರಾಮ, ಕರ್ನಾಟಕ',
+          haldiLocationButton: '📍 ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ಸ್ಥಳ ನೋಡಿ',
           ceremonyKicker: 'ಶುಭ ಮುಹೂರ್ತ ಮತ್ತು ಸ್ಥಳ',
           ceremonyHeading: 'ವಿವಾಹದ ವಿವರಗಳು',
           dateLabel: 'ವಿವಾಹದ ದಿನಾಂಕ',
