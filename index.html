@@ -840,6 +840,24 @@
       overflow: hidden;
     }
 
+    .haldi-ceremony-image {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto 24px;
+      overflow: hidden;
+      border: 2px solid rgba(212, 175, 55, 0.75);
+      border-radius: 16px;
+      background: #fff8e8;
+      box-shadow: 0 12px 28px rgba(92, 10, 24, 0.12);
+    }
+
+    .haldi-ceremony-image img {
+      display: block;
+      width: 100%;
+      height: clamp(190px, 42vw, 330px);
+      object-fit: cover;
+    }
+
     .haldi-section::before,
     .haldi-section::after {
       position: absolute;
@@ -1439,6 +1457,10 @@
         <div class="section-kicker" data-i18n="haldiKicker">A joyful pre-wedding celebration</div>
         <h2 class="section-title" data-i18n="haldiHeading">Haldi Ceremony</h2>
         <div class="section-divider"><span>❖</span></div>
+
+        <figure class="haldi-ceremony-image">
+          <img src="./images/Golden Haldi Ceremony Portrait.png" alt="Bride celebrating the Haldi ceremony" />
+        </figure>
 
         <div class="details-grid">
           <div class="detail-card">
