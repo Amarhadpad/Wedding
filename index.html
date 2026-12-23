@@ -392,6 +392,25 @@
       font-size: 1rem;
     }
 
+    .temple-venue-image {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto 24px;
+      overflow: hidden;
+      border: 2px solid rgba(212, 175, 55, 0.75);
+      border-radius: 16px;
+      background: #fff8e8;
+      box-shadow: 0 12px 28px rgba(92, 10, 24, 0.12);
+    }
+
+    .temple-venue-image img {
+      display: block;
+      width: 100%;
+      height: clamp(190px, 42vw, 330px);
+      object-fit: cover;
+      object-position: center 55%;
+    }
+
     .section-kicker {
       text-align: center;
       font-family: var(--font-serif);
@@ -1456,6 +1475,10 @@
         <div class="section-kicker" data-i18n="ceremonyKicker">Shubha Muhurtham &amp; Venue</div>
         <h2 class="section-title" data-i18n="ceremonyHeading">Wedding Details</h2>
         <div class="section-divider"><span>❖</span></div>
+
+        <figure class="temple-venue-image">
+          <img src="./images/Temple Gopuram.png" alt="Decorated South Indian temple gopuram" />
+        </figure>
 
         <div class="details-grid">
           <div class="detail-card">
